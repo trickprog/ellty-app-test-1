@@ -1,0 +1,31 @@
+.app {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #E5E7EB 0%, #D1D5DB 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.app__container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  width: 100%;
+}
+
+.app_list-container{
+  display: flex;
+  width: 100%;
+  gap: 20px;
+}
+
+.app_page_panel{
+  min-height: 80vh;
+  min-width: 80dvh;
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

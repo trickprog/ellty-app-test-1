@@ -1,0 +1,25 @@
+.simple-checkbox-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+  background: rgb(204, 204, 204);
+  border: 2px dashed #9747FF;
+  border-radius: 8px;
+  width: fit-content;
+}
+
+/* Override CheckboxItem styles to center checkboxes without labels */
+.simple-checkbox-list .checkbox-item {
+  padding: 4px;
+  margin: 0;
+}
+
+.simple-checkbox-list .checkbox-label {
+  justify-content: center;
+  min-width: auto;
+}
+
+.simple-checkbox-list .checkbox-text {
+  display: none;
+}

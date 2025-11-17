@@ -1,0 +1,9 @@
+.done-button-panel {
+  background: rgb(204, 204, 204);
+  border: 2px dashed #9747FF;
+  border-radius: 12px;
+  padding: 16px;
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+}
